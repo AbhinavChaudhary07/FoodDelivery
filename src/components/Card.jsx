@@ -15,7 +15,7 @@ function Card({name,image,id,price,type}) {
      <div className='text-lg font-semibold text-green-500'>Rs {price}/-</div>
      <div className='flex justify-center items-center gap-2 text-green-500 text-lg font-semibold '><LuLeafyGreen /><span>{type}</span></div>
       </div>
-      <button className='w-full p-3 rounded-lg bg-green-300 text-gray-700 font-semibold hover:bg-green-400 transition-all shadow-lg'>Add to Cart</button>
+      <button className='w-full p-3 rounded-lg bg-green-300 text-gray-700 font-semibold hover:bg-green-400 transition-all shadow-lg'>Add To Cart</button>
     </div>
   )
 }
